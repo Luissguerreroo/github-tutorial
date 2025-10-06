@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="formulario">
+            <div class="inicio-register">
+                <form action="" class="IniciarSesion">
+                    <h2 class="tiulo">Iniciar Sesion</h2>
+                    <div class="contenedor-inputs">
+                        <i class="bi bi-person-fill"></i>
+                        <input type="text" placeholder="Nombre de usuario">
+                    </div>
+                    <div class="contenedor-inputs">
+                        <i class="bi bi-key-fill"></i>
+                        <input type="password" placeholder="Contraseña">
+                    </div>
+                    <input type="submit" value="Iniciar Sesion" class="btn-login">
+
+                    <p class="SocialLogin">Iniciar Sesion por:</p>
+                    <div class="RedesSociales">
+                        <a href="#" class="iconos"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="iconos"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="iconos"><i class="bi bi-google"></i></a>
+                        <a href="#" class="iconos"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </form>
+
+                <form action="" class="Registrarse">
+                    <h2 class="tiulo">Registrarse</h2>
+                    <div class="contenedor-inputs">
+                        <i class="bi bi-person-fill"></i>
+                        <input type="text" placeholder="Nombre de usuario">
+                    </div>
+                    <div class="contenedor-inputs">
+                        <i class="bi bi-envelope-fill"></i>
+                        <input type="text" placeholder="Correo electronico">
+                    </div>
+                    <div class="contenedor-inputs">
+                        <i class="bi bi-key-fill"></i>
+                        <input type="password" placeholder="Contraseña">
+                    </div>
+                    <input type="submit" value="Registrarse" class="btn-login">
+
+                    <div class="RedesSociales">
+                        <p class="SocialLogin">Iniciar Sesion por:</p>
+                        <a href="#" class="iconos"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="iconos"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="iconos"><i class="bi bi-google"></i></a>
+                        <a href="#" class="iconos"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="Panel">
+            <div class="panel Izquierdo">
+                <div class="content">
+                    <h3>Nuevo Aquí?</h3>
+                    <p>Registrate y disfruta de nuestros servicios</p>
+                    <button class="btn-login transparente" id="registrarse">Registrarse</button>
+
+                    <img src="../img/logo.jpg" class="imagen" alt="imagen">
+                </div>
+            </div>
+
+            <div class="panel Derecho">
+                <div class="content">
+                    <h3>Ya tienes cuenta?</h3>
+                    <p>Inicia Sesion y disfruta de nuestros servicios</p>
+                    <button class="btn-login transparente" id="IniciaSesion">Iniciar Sesion</button>
+
+                    <img src="../img/logo.jpg" class="imagen" alt="imagen">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

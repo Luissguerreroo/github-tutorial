@@ -1,0 +1,227 @@
+:root {
+	--primary-color: #c7a17a;
+	--background-color: #f9f5f0;
+	--dark-color: #151515;
+}
+
+html {
+	font-size: 62.5%;
+	font-family: 'Poppins', sans-serif;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+    margin-top: 0%;
+}
+
+/* Banner container con fondo de imágenes deslizantes */
+.banner {
+    position: relative;
+    width: 100%; 
+    aspect-ratio: 16 / 8;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centra el contenido de manera vertical y horizontal */
+    overflow: hidden;
+    background-image: linear-gradient(100deg, #000000, #00000020);
+  }
+  
+  /* Slider de imágenes con desplazamiento */
+  .slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Asegura que las imágenes queden detrás del contenido */
+  }
+  
+  .slider ul {
+    display: flex;
+    width: 400%; 
+    padding: 0;
+    margin: 0;
+    animation: slide 15s infinite cubic-bezier(0.55, 0.48, 0.37, 0.92); 
+  }
+  
+  @keyframes slide {
+    0% {margin-left: 0;}
+    20% {margin-left: 0;}
+    
+    25% {margin-left: -100%;}
+    45% {margin-left: -100%;}
+    
+    50% {margin-left: -200%;}
+    70% {margin-left: -200%;}
+    
+    75% {margin-left: -300%;}
+    100% {margin-left: -300%;}
+  }
+  
+  .banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+  }
+  
+  /* Contenido de texto sobre el banner */
+  .c-banner {
+    position: absolute; 
+    left: 10%; 
+    z-index: 1; 
+    text-align: left; 
+    color: white;
+    max-width: 50rem; 
+    padding: 10rem 2rem; 
+  }
+  
+.c-banner p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+  
+  .c-banner h2 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  
+  .c-banner a {
+    margin-top: 2rem;
+    text-decoration: none;
+    color: #fff;
+    background-color: var(--primary-color);
+    display: inline-block;
+    padding: 1rem 3rem;
+    text-transform: uppercase;
+    border-radius: 3rem;
+  }
+  
+  .c-banner a:hover {
+    background-color: #dab896; 
+    transform: scale(1.1); 
+    transition: all 0.3s ease;
+    }
+
+    @media (max-width: 800px) {
+        span, .busqueda{
+            display: none;
+        }
+    
+        .icono-busqueda {
+            display: block;
+        }
+        .c-banner {
+            padding: 6rem 2rem; 
+        }
+    
+        .c-banner h2 {
+            font-size: 1.8rem; 
+        }
+    
+        .c-banner p {
+            font-size: 1rem; 
+        }
+    
+        .c-banner a {
+            padding: 0.8rem 2.5rem; 
+        }
+    }
+    
+    /* Pantallas pequeñas (0 - 600px) */
+    @media (max-width: 500px) {
+        span{
+            display: inline;
+        }
+        .busqueda, .menu-btn{
+            display: flex;
+            max-width: 90%;
+        }
+        .btn-buscar {
+            padding: 0 1rem; 
+        }
+    
+        .icon-style2{
+            font-size: 20px;
+        }
+        .icono-busqueda, .text1 {
+            display: none;
+        }
+    
+       .menu{
+            border-top: 1px solid #d2b495;
+            display: none;
+            position: absolute;
+            flex-direction: column;
+            top: 100%;
+            right: 55%;
+            width: 45%;
+            text-align: center;
+            background-color: var(--primary-color);
+        }
+    
+        .menu.active {
+            display: block;
+        }
+    
+        .menu li {
+            margin-top:0;
+            padding: 0;
+            width: 100%;
+        }
+    
+        .submenu {
+            display: none;
+            position: absolute; 
+            top: 75px; 
+            left: 105%;
+            width: auto;
+            text-align: left; 
+            background-color: rgba(175, 135, 95, 0.8);
+            padding: 1rem; 
+            flex-direction: column;
+        }
+        .submenu::before {
+            content: ''; 
+            position: absolute;
+            top: 15px; 
+            left: -15px; 
+            border-left: 10px solid transparent; 
+            border-right: 10px solid transparent; 
+            border-bottom: 10px solid rgba(175, 135, 95, 0.8); 
+            transform: rotate(-90deg);
+        }
+        
+        .submenu li {
+            margin-top:0;
+            padding: 0;
+            width: 100%;
+        }
+        .menu-footer {
+            grid-template-columns: 1fr; 
+            gap: 2rem; 
+            text-align: center;
+        }
+    
+        .title-footer {
+            font-size: 1.4rem; 
+        }
+    
+        .contact-info ul li,
+        .information ul li {
+            font-size: 1.2rem; 
+        }
+    
+        .icons {
+            gap: 0.5rem;     
+        }
+    
+    }
+    
